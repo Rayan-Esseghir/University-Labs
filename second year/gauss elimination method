@@ -1,0 +1,211 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "4868afa4",
+   "metadata": {},
+   "source": [
+    "# Gauss Elimination Method\n",
+    "\n",
+    "This notebook walks through the **Gauss Elimination Method** step by step, including:\n",
+    "- The **elimination phase**, which transforms the system to upper triangular form.\n",
+    "- The **back substitution phase**, which solves for the unknowns."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "48058b4c",
+   "metadata": {},
+   "source": [
+    "## Elimination Phase\n",
+    "\n",
+    "Assume that the first $k$ rows of matrix $A$ have been transformed into upper triangular form. \n",
+    "We now want to eliminate the $k$-th column entries below the pivot $A_{kk}$.\n",
+    "Let us consider the augmented matrix at an intermediate step in the elimination phase:\n",
+    "\n",
+    "$$\n",
+    "\\left[\n",
+    "\\begin{array}{cccccccc|c}\n",
+    "A_{11} & A_{12} & A_{13} & \\cdots & A_{1k} & \\cdots & A_{1j}& A_{1n} & b_1 \\\\\n",
+    "0      & A_{22} & A_{23} & \\cdots & A_{2k} & \\cdots & A_{2j}& A_{2n} & b_2 \\\\\n",
+    "0      & 0      & A_{33} & \\cdots & A_{3k} & \\cdots & A_{3j}& A_{3n} & b_3 \\\\\n",
+    "\\vdots & \\vdots & \\vdots & \\ddots & \\vdots & \\ddots & \\vdots & \\vdots \\\\\n",
+    "0      & 0      & 0      & \\cdots & A_{kk} & \\cdots & A_{kj}& A_{kn} & b_k \\\\ \\hline\n",
+    "\\vdots & \\vdots & \\vdots &        & \\vdots & \\ddots & \\vdots & \\vdots \\\\\n",
+    "0      & 0      & 0      & \\cdots & A_{ik} & \\cdots & A_{ij} & A_{in}& b_i \\\\\n",
+    "\\vdots & \\vdots & \\vdots &        & \\vdots &        & \\vdots & \\vdots \\\\\n",
+    "0      & 0      & 0      & \\cdots & A_{nk} & \\cdots & A_{nj}& A_{nn} & b_n\n",
+    "\\end{array}\n",
+    "\\right]\n",
+    "\\quad\n",
+    "\\begin{array}{l}\n",
+    "\\\\ \\\\ \\leftarrow \\text{pivot row} \\\\\n",
+    "\\\\ \\leftarrow \\text{row being transformed}\n",
+    "\\end{array}\n",
+    "$$\n",
+    "\n",
+    "Let $\\lambda = \\frac{A_{ik}}{A_{kk}}$ be the multiplier used to eliminate $A_{ik}$ by row operations. Then:\n",
+    "\n",
+    "\\begin{align}\n",
+    "A_{ij} &\\leftarrow A_{ij} - \\lambda A_{kj}, \\quad j =k,k+1, ..., n \\\\\n",
+    "b_i &\\leftarrow b_i - \\lambda b_k \n",
+    "\\end{align}\n",
+    "To avoid unnecessary operations, \n",
+    "1. When $ A_{ik} = 0 $, the transformation of row i is skipped, and we starts j with k + 1 rather than k.  \n",
+    "\n",
+    "\n",
+    "These operations transform the system into an upper triangular form.\n",
+    " "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "f46cb0b4",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "import numpy as np\n",
+    "\n",
+    "def gauss_elimination(a, b):\n",
+    "    \"\"\"Performs Gaussian elimination on augmented matrix [a|b].\"\"\"\n",
+    "    #write here\n",
+    "    return a, b"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b95289ab",
+   "metadata": {},
+   "source": [
+    "## Back Substitution Phase\n",
+    "\n",
+    "After Gaussian elimination, we are left with an upper triangular system:\n",
+    "\n",
+    "$$A \\vec{x} = b$$\n",
+    "\n",
+    "We solve this system from the bottom up:\n",
+    "\n",
+    "\\begin{align*}\n",
+    "x_n &= \\frac{b_n}{A_{nn}} \\\\\n",
+    "x_k &= \\frac{1}{A_{kk}} \\left( b_k - \\sum_{j=k+1}^{n} A_{kj} x_j \\right), \\quad k = n-1, n-2, ..., 0\n",
+    "\\end{align*}"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "27fdcf20",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "def back_substitution(a, b):\n",
+    "    \"\"\"Performs back substitution assuming 'a' is upper triangular.\"\"\"\n",
+    "    # write here\n",
+    "    return x"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "738f4192",
+   "metadata": {},
+   "source": [
+    " During back substitution b is overwritten by the solution vector x , so that\n",
+    "b contains the solution upon exit."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "59289df8",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "import numpy as np\n",
+    "\n",
+    "def gaussElimin(a, b):\n",
+    "    #write here\n",
+    "    return b"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a2efeafb",
+   "metadata": {},
+   "source": [
+    "## Example Usage"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "595e5cdc",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Solution: [ 0.58       -0.00666667 -0.63333333  1.26666667]\n"
+     ]
+    },
+    {
+     "data": {
+      "text/plain": [
+       "np.float64(-37.99999999999999)"
+      ]
+     },
+     "execution_count": 18,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "# Example system:\n",
+    "# 2x + 3y - z = 5\n",
+    "# 4x + 4y - 3z = 3\n",
+    "# -2x + 3y - z = 1\n",
+    "\n",
+    "A = np.array([\n",
+    "    [1, 2, 3, 5],\n",
+    "    [3, 1, 4, 3],\n",
+    "    [0, 2, 4, 2],\n",
+    "    [0, 2, 6, 3]\n",
+    "])\n",
+    "\n",
+    "b = np.array([5.0, 3.0, 1.0,1])\n",
+    "\n",
+    "# Apply Gauss Elimination\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "e2116350-1284-419b-b609-675832606b99",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.1"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}

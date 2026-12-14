@@ -1,0 +1,585 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "721aee44-6d7e-4d76-8bbf-9081c9bd2117",
+   "metadata": {},
+   "source": [
+    "# LabWork4 :  Ndarray\n",
+    "The **official Python 3.13 documentation site** is available on the **lab PCs**.  \n",
+    "\n",
+    " **How to Use It?**  \n",
+    "- Open the file **My Web Sites** on your lab PC.\n",
+    "- Open **index.html**\n",
+    "- Search for functions, syntax, and explanations.  \n",
+    "- Use it while working on your exercises. \n",
+    "\n",
+    "These tasks are primarily drawn from the course. \n",
+    "\n",
+    "* [Click here to read Chapter 2 Unit 2 -  NumPy](https://drive.google.com/file/d/1_4aQZvsUWNoSke3UUnCG4FesLvftwRRM/view?usp=drive_link)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "77770ac3",
+   "metadata": {},
+   "source": [
+    "## Part One: NumPy Routines"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5d0e3cd1",
+   "metadata": {},
+   "source": [
+    "### 1. Import NumPy and Get Documentation"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6e486786",
+   "metadata": {},
+   "source": [
+    "1. Write the instructions to import the NumPy module and alias it as `np`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "b1e4e9de",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "import numpy as np"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "99e632c6",
+   "metadata": {},
+   "source": [
+    "2. How to get help on a NumPy function?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "cf16e147",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "10af5539",
+   "metadata": {},
+   "source": [
+    "### 2. Array Creation (Shapes and Types)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f4e45352",
+   "metadata": {},
+   "source": [
+    "3. Create a 1D NumPy array containing integers from 0 to 9."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "10d8c2b7",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e6acda13",
+   "metadata": {},
+   "source": [
+    "4. Create a 2D NumPy array containing integers from 0 to 15 arranged in a 4x4 grid."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "ac38d3d9",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c2d84947",
+   "metadata": {},
+   "source": [
+    "5. Create a 1D NumPy array containing the values 2, 4, 6, 8, and 10 using the `np.arange()` function."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "ab4b729a",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "025e237b",
+   "metadata": {},
+   "source": [
+    "6. Create a 3D NumPy array containing random floating-point numbers between 0 and 1 with shape (2, 3, 4)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "699f151e",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e1ad7c6a",
+   "metadata": {},
+   "source": [
+    "7. Create a 1D NumPy array of length 5 containing all zeros."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "eba51b5d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "cf190c90",
+   "metadata": {},
+   "source": [
+    "8. Create a 1D NumPy array of length 8 containing all ones."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "87304dd6",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b9b37f03",
+   "metadata": {},
+   "source": [
+    "9. Create a 2D NumPy array with shape (3, 2) containing all zeros."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "cb56907f",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "fe3f1e68",
+   "metadata": {},
+   "source": [
+    "10. Create a 2D NumPy array with shape (4, 3) containing all ones."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c2996463",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "991cd045",
+   "metadata": {},
+   "source": [
+    "11. Create a 1D NumPy array containing 30 equally spaced values between 0 and 1."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "dbf201fd",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0a7aaceb",
+   "metadata": {},
+   "source": [
+    "12. Create a 4x4 2D array with ones on the diagonal and zeros elsewhere."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "92293b24",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6a63e278",
+   "metadata": {},
+   "source": [
+    "13. Create a 5x2 array of float numbers, filled with 7."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "13ebb977",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1d67d8f2",
+   "metadata": {},
+   "source": [
+    "14. Let `x = np.arange(7, dtype=np.int64)`. Create an array of 8 with the same shape and type as `x`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1c8b17e0",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "db3e9037",
+   "metadata": {},
+   "source": [
+    "15. Show the documentation of the following NumPy functions then try to use them: `np.asarray`, `np.asmatrix`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "05a8f642",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "93cadb4f",
+   "metadata": {},
+   "source": [
+    "16. Let `x = np.array([1, 2, 3])`. Create an array copy of `x`, which has a different `id` from `x`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "82385230",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5e80123f",
+   "metadata": {},
+   "source": [
+    "17. Create a 1D array of 50 elements spaced evenly on a log scale between 3.0 and 10.0."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "073fc104",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9c48730f",
+   "metadata": {},
+   "source": [
+    "18. Use the function `np.diagflat` to create a matrix with the diagonal `[1,2,3,4,5,6,7]`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c6389e49",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a4876b9f",
+   "metadata": {},
+   "source": [
+    "19. Read the help of the functions `np.tri`, `np.tril`, and `np.triu` then use them to create the following arrays.\n",
+    "    \n",
+    " 1- An array with ones at and below the given diagonal and zeros elsewhere.\n",
+    "    \n",
+    " 2- Lower and upper triangle of \n",
+    "\n",
+    "\\begin{bmatrix}\n",
+    "1 & 2 & 3 & 4 \\\\\n",
+    "5 & 6 & 7 & 8  \\\\\n",
+    "9 & 10 & 11 & 12 \\\\\n",
+    "13& 14 & 15 & 16 \\\\\n",
+    "\\end{bmatrix}\n",
+    "\n",
+    "\\begin{bmatrix}\n",
+    "1 & 2 & 3 \\\\\n",
+    "5 & 6 & 7 \\\\\n",
+    "9 & 10 & 11 \\\\\n",
+    "13& 14 & 15 \\\\\n",
+    "\\end{bmatrix}\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "65f8ec2d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a043aaf1",
+   "metadata": {},
+   "source": [
+    "### 3. Array Manipulation"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "2f236151",
+   "metadata": {},
+   "source": [
+    "20. Let `x` be a ndarray `[10, 10, 3]` with all elements set to one. Reshape `x` so that the size of the second dimension equals 150."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "86f0376e",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5ece0ddf",
+   "metadata": {},
+   "source": [
+    "21. Execute the following instructions then guess what the negative index does:\n",
+    "```python\n",
+    "np.reshape(x, [-1, 3, 25])\n",
+    "np.reshape(x, [-1, 50])\n",
+    "```"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b73d0cef",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1bd47a7f",
+   "metadata": {},
+   "source": [
+    "22. Let `x` be the array `[[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11]]`. Convert it to `[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "818c7695",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "107a6cd7",
+   "metadata": {},
+   "source": [
+    "23. Execute the following instructions then guess what `np.squeeze` does:\n",
+    "```python\n",
+    "x = np.ones((3, 1, 2))\n",
+    "print(x)\n",
+    "np.squeeze(x)\n",
+    "```"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "951fdba4",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "bd59bdf9",
+   "metadata": {},
+   "source": [
+    "24. What is the instruction that transposes a matrix?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "254d357d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Write your code here\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b98d452c-f520-4930-a854-084dda0a6633",
+   "metadata": {},
+   "source": [
+    "## Indexing\n",
+    "Let the arrays be defined as:\n",
+    "\n",
+    "<img src=\"S111.jpg\" width=\"220\">\n",
+    "\n",
+    "<img src=\"S222.jpg\" width=\"250\">\n",
+    "\n",
+    "- Access the red, yellow and blue elements\n",
+    "- Use boolean indexing to filter out even numbers.\n",
+    "- Replace the odd numbers between 5 and 16 by -2"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a9198095-8693-47da-80de-cc5471a61708",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.1"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
